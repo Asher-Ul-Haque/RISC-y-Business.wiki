@@ -1,7 +1,7 @@
 # Welcome to <b>RISC-y Business</b> Wiki 🥳
 
 <p align = "center">
-   <img src = "https://github.com/Asher-Ul-Haque/RISC-y-Business/assets/147892995/8be46159-d781-4485-bf3a-993342d4f824">
+   <img src = "https://github.com/RISCY-Business/RISC-y-Business/assets/147892995/49c6cbb1-3238-4301-8b47-7abfd4f9c4ff">
 </p>
 
 
