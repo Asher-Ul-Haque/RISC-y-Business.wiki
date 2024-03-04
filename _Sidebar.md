@@ -20,7 +20,7 @@
 
 # Key Features
 
-- [Simplified RISC ISA](https://github.com/RISCY-Business/RISC-y-Business/wiki/Simplified-RISC-ISA#bonus-type-instructions)
+- [Simplified RISC ISA](https://github.com/RISCY-Business/RISC-y-Business/wiki/Simplified-RISC-ISA)
 - [Efficient Assembling](link-to-efficient-assembling)
 - [Accurate Simulation](link-to-accurate-simulation)
 - [Extensive Documentation](link-to-extensive-documentation)
