@@ -16,7 +16,7 @@
 
 # Overview
 
-- [About RISC-y Business](https://github.com/Asher-Ul-Haque/RISC-y-Business/wiki/Home)
+- [About RISC-y Business](https://github.com/RISCY-Business/RISC-y-Business/wiki)
 
 # Key Features
 
