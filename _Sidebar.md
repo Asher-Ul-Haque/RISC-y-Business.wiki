@@ -1,7 +1,7 @@
 # Table of Contents
 
 <p align = "center">
-   <img src = "https://github.com/Asher-Ul-Haque/RISC-y-Business/assets/147892995/7b3ee2eb-503b-4f46-a68d-f7b852bbaafe">
+   <img src = "https://github.com/RISCY-Business/RISC-y-Business/assets/147892995/820f3178-4fb2-40d9-8deb-4a2afbbf2c04">
 </p>
 
 
