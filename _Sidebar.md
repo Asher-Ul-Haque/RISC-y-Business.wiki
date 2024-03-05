@@ -21,14 +21,13 @@
 # Key Features
 
 - [Simplified RISC ISA](https://github.com/RISCY-Business/RISC-y-Business/wiki/Simplified-RISC-ISA)
-- [Efficient Assembling](link-to-efficient-assembling)
+- [Efficient Assembling](https://github.com/RISCY-Business/RISC-y-Business/wiki/Efficient-Assembling)
 - [Accurate Simulation](link-to-accurate-simulation)
-- [Extensive Documentation](link-to-extensive-documentation)
 
 # Getting Started
 
 - [Installation Guide](link-to-installation-guide)
-- [Hello, World! Example](link-to-hello-world-example)
+- [Odd Even Example](https://github.com/RISCY-Business/RISC-y-Business/wiki/Odd-Even-Example)
 - [Advanced Features and Optimizations](link-to-advanced-features)
 
 
