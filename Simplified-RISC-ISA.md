@@ -29,7 +29,7 @@ RISC V is a load-store type Instruction Set Architecture (ISA), where data is br
 | 5’b0100_0 | x8        | s0/fp       | Saved register/frame pointer| Callee |
 | 5’b0100_1 | x9        | s1       | Saved Register                | Callee |
 | 5’b0101_{0,1} | x10-11      | a0-1   | Function arguments/return values | Caller |
-| (5’b011_{00-11}), (5'b1000_1)  | a2-7    | x12-17   | Function arguments           | Caller |
+| (5’b011_{00-11}), (5'b1000_1)  | x12-17   | a2-7   | Function arguments           | Caller |
 | 5’b1_{0010-1101} | x18-27        | s2-11   | Saved registers             | Caller |
 | 5’b111_{00-11}  | x28-31    | t3-6   | Temporaries                 | Caller |
 
