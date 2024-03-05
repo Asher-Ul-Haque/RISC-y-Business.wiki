@@ -35,3 +35,8 @@ _to see more about register check the ISA_
    - `Returns` : Register pointer
    - Searches the register int he register file by ABI in O(1) time and returns the register by pointer. returns **NULL** if not found.
 
+### `TESTING`
+ - The compilation was done in linux using gnu gcc compiler for C.
+ - Compile command: `gcc -o test1 testing_1.c ../../src/register/registers.c` assuming directory is the registerTesting directory
+ - Test0 was done and successful. The expected result is all 32 registers listed and all bits in all registers set to 0.
+ - Test1 was done and successful. The expected result is all 32 registers,found by ABI in the registerFile listed by ABI and all bits set to 0.
