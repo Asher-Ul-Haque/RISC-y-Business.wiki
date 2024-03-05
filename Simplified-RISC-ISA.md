@@ -19,19 +19,19 @@ RISC V is a load-store type Instruction Set Architecture (ISA), where data is br
 
 | Address | Register | ABI Name | Description                        | Saver  |
 |---------|----------|----------|------------------------------------|--------|
-| 5’b0000 | 0        | x0       | Hard-wired zero                    | -      |
-| 5’b0000 | 1        | x1       | ra (Return address)                | Caller |
-| 5’b0001 | 0        | x2       | sp (Stack Pointer)                 | Callee |
-| 5’b0001 | 1        | x3       | gp (Global Pointer)                | -      |
-| 5’b0010 | 0        | x4       | tp (Thread Pointer)                | -      |
-| 5’b0010 | 1        | x5       | t0 (Temporary/alternate link) register | Caller |
-| 5’b00   | 110,111  | x6-7     | t1-2 (Temporaries)                 | Caller |
-| 5’b0100 | 0        | x8       | s0/fp (Saved register/frame pointer)| Callee |
-| 5’b0100 | 1        | x9       | s1 (Saved Register)                | Callee |
-| 5’b0101 | 0,1      | x10-11   | a0-1 (Function arguments/return values) | Caller |
-| 5’b011  | 00-11    | x12-17   | a2-7 (Function arguments)           | Caller |
-| 5’b1000 | 1        | x18-27   | s2-11 (Saved registers)             | Caller |
-| 5’b111  | 00-11    | x28-31   | t3-6 (Temporaries)                 | Caller |
+| 5’b0000_0 | x0        | zero       | Hard-wired zero                    | -      |
+| 5’b0000_1 | x1        | ra       | Return address                | Caller |
+| 5’b0001_0 | x2        | sp       | Stack Pointer                 | Callee |
+| 5’b0001_1 | x3        | gp       | Global Pointer                | -      |
+| 5’b0010_0 | x4        | tp       | Thread Pointer                | -      |
+| 5’b0010_1 | x5        | t0       | Temporary/alternate link register | Caller |
+| 5’b00_{110,111}   | x6-7  | t1-2     | Temporaries                 | Caller |
+| 5’b0100_0 | x8        | s0/fp       | Saved register/frame pointer| Callee |
+| 5’b0100_1 | x9        | s1       | Saved Register                | Callee |
+| 5’b0101_{0,1} | x10-11      | a0-1   | Function arguments/return values | Caller |
+| (5’b011_{00-11}), (5'b1000_1)  | a2-7    | x12-17   | Function arguments           | Caller |
+| 5’b1_{0010-1101} | x18-27        | s2-11   | Saved registers             | Caller |
+| 5’b111_{00-11}  | x28-31    | t3-6   | Temporaries                 | Caller |
 
 
 ***
