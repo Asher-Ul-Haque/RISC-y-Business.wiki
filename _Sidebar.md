@@ -21,6 +21,8 @@
 - [Advanced Features and Optimizations](link-to-advanced-features)
 
 
-# Resources
+# Documentation
 
-- [Documentation](link-to-documentation)
+- [File Structure](https://github.com/RISCY-Business/RISC-y-Business/wiki/FileStructure)
+- [Bit handling](https://github.com/RISCY-Business/RISC-y-Business/wiki/BitHandling)
+- [Registers](https://github.com/RISCY-Business/RISC-y-Business/wiki/Registers)
