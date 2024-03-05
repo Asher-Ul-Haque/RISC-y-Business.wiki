@@ -27,7 +27,7 @@
 # Getting Started
 
 - [Installation Guide](link-to-installation-guide)
-- [Odd Even Example](https://github.com/RISCY-Business/RISC-y-Business/wiki/Odd-Even-Example)
+- [Odd Even Example](https://github.com/RISCY-Business/RISC-y-Business/wiki/Odd%E2%80%90Even%E2%80%90Example)
 - [Advanced Features and Optimizations](link-to-advanced-features)
 
 
