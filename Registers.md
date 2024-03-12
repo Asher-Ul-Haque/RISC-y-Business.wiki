@@ -1,42 +1,78 @@
 # DOCUMENTATION FOR REGISTERS
-_to see more about register check the ISA_
 
-***
+---
 
-### `MACROS`
- - REGISTER_COUNT : the total number of registers. Set to 32
- - REGISTER_SIZE  : number of bits in a register. Set to 32.
+The Register struct represents a 32-bit register with an ABI name and a 5-bit address. The RegisterFile struct is an array of registers.
 
-### `REGISTER AND REGISTER FILE STRUCTS`
- - A register is just an array of 32 bits and a ABI
- - A register file is an array of registers
+## Table of Contents
 
-### `ABI (Application Binary Interface)`
- - The abi for the registers is a static and const array of char* (strings). Each register has a unique abi
- - A simple hash function is taken for lookup by abi name for a register. The function is like so:
-   - initialise the hash to 0
-   - for each character in the abi left shift by 5 bits
-   - add the ascii value of the current character
-   - take the modulo REGISTER_COUNT to ensure that it can be used as an index
+- [Register Struct](#register-struct)
+- [RegisterFile Struct](#registerfile-struct)
+- [Initialization and Deallocation](#initialization-and-deallocation)
+- [Access Functions](#access-functions)
+- [Utility Functions](#utility-functions)
 
-### `FUNCTIONS`
- - **`Init`**
-   - `Arguments` : None
-   - `Returns` : RegisterFile pointer
-   - Allocates memory once for all registers, and then chunks that memory for all register. Gives each register its ABI and initialises all bits of all registers to 0. Throws **error** if fail to allocate memory.
+---
 
- - **`deallocateRegisters`**
-   - `Arguments` : RegisterFile pointer
-   - `Returns` : None
-   - Frees the memory for all registers in the register file
+## `REGISTER STRUCT`
 
- - **`getRegsiter`**
-   - `Arguments` : RegisterFile pointer, constant char pointer (String)
-   - `Returns` : Register pointer
-   - Searches the register int he register file by ABI in O(1) time and returns the register by pointer. returns **NULL** if not found.
+- Represents a 32-bit register with an ABI name and a 5-bit address.
 
-### `TESTING`
- - The compilation was done in linux using gnu gcc compiler for C.
- - Compile command: `gcc -o test1 testing_1.c ../../src/register/registers.c` assuming directory is the registerTesting directory
- - Test0 was done and successful. The expected result is all 32 registers listed and all bits in all registers set to 0.
- - Test1 was done and successful. The expected result is all 32 registers,found by ABI in the registerFile listed by ABI and all bits set to 0.
+---
+
+## `REGISTERFILE STRUCT`
+
+- Represents an array of 32 registers.
+
+---
+
+## Initialization and Deallocation
+
+#### `RegisterFile* init()`
+
+Creates and initializes a RegisterFile structure with all registers set to 0.
+
+#### `void deallocateRegisters(RegisterFile *REGISTER_FILE)`
+
+Frees the memory allocated for the RegisterFile structure.
+
+---
+
+## Access Functions
+
+#### `Register* getRegister(RegisterFile *REGISTER_FILE, const char* ABI)`
+
+Returns a pointer to the register with the specified ABI name.
+
+#### `const char* getABI(RegisterFile *REGISTER_FILE, unsigned int index)`
+
+Returns the ABI name of the register at the specified index.
+
+#### `const Bit* getAddress(RegisterFile *REGISTER_FILE, const char* ABI)`
+
+Returns a pointer to the address of the register with the specified ABI name.
+
+---
+
+## Utility Functions
+
+#### `unsigned int hash(const char* abiName)`
+
+Generates a hash value for the given ABI name to determine the index of the register in the RegisterFile array.
+
+#### `void setRegisterValue(Register *REGISTER, const Bit BITS[REGISTER_SIZE])`
+
+Sets the value of a register using the provided array of bits.
+
+#### `void setBit(Register *REGISTER, unsigned int INDEX, const Bit *BIT)`
+
+Sets the value of a specific bit in the register.
+
+#### `void printRegister(const Register *REGISTER)`
+
+Prints the contents of a register.
+
+#### `void printRegisterFile(const RegisterFile *REGISTER_FILE)`
+
+Prints the contents of the entire register file.
+
