@@ -26,3 +26,4 @@
 - [File Structure](https://github.com/RISCY-Business/RISC-y-Business/wiki/FileStructure)
 - [Bit handling](https://github.com/RISCY-Business/RISC-y-Business/wiki/BitHandling)
 - [Registers](https://github.com/RISCY-Business/RISC-y-Business/wiki/Registers)
+- [Memory](https:://github.com/RISCY-Business/RISC-y-Business/wiki/Memory)
