@@ -31,9 +31,9 @@
 
 <b>
 
-1. Avi Avinav (2023159)
+1. Asher-Ul-Haque (2023151)
 
-2. Asher-Ul-Haque (2023151)
+2. Avi Avinav (2023159)
 
 3. Divyanshu Yadav (2023211)
 
